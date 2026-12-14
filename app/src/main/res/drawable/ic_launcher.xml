@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icono: matraz de laboratorio con ondas de sonido -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#1E2A38" android:pathData="M54,4a50,50 0,1 1,0 100a50,50 0,1 1,0 -100z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M44,24h20v4h-3v16l15,26c2,3.5 -0.5,8 -4.5,8h-35c-4,0 -6.5,-4.5 -4.5,-8l15,-26v-16h-3z" />
+    <path android:fillColor="#3AC7A0" android:pathData="M38,62h32l5,8.5c1,1.8 -0.3,3.5 -2.3,3.5h-37.4c-2,0 -3.3,-1.7 -2.3,-3.5z" />
+    <path android:fillColor="#FF8A00" android:pathData="M78,40a4,4 0,1 1,0.01 0zM86,32a2.5,2.5 0,1 1,0.01 0z" />
+</vector>
